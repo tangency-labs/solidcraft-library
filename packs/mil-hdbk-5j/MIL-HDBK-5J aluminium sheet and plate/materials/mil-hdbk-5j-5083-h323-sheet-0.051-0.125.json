@@ -1,0 +1,25 @@
+{
+  "id": "mil-hdbk-5j-5083-h323-sheet-0.051-0.125",
+  "look": "appearance-aluminum-satin",
+  "card": {
+    "schema_version": 3,
+    "designation": "5083-H323 sheet, 0.051 to 0.125 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Aluminium-magnesium alloy 5083 in temper H323, bare (not clad) sheet 0.051 to 0.125 in. thick, to AMS-QQ-A-250/6.\nThe strengths are the handbook's room-temperature design values, each in the grain direction it names. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.",
+    "designations": ["5083-H323", "AMS-QQ-A-250/6"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 310264078.192576}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(b), page 3-232, Ftu (L) row, A-basis column; printed 45 ksi", "direction": "longitudinal", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "a_basis"},
+      {"data": {"kind": "tensile_strength", "pa": 324053592.778913}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(b), page 3-232, Ftu (L) row, B-basis column; printed 47 ksi", "direction": "longitudinal", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "b_basis"},
+      {"data": {"kind": "yield_strength", "pa": 234421747.967724}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(b), page 3-232, Fty (L) row, A-basis column; printed 34 ksi", "direction": "longitudinal", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "a_basis"},
+      {"data": {"kind": "yield_strength", "pa": 248211262.554061}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(b), page 3-232, Fty (L) row, B-basis column; printed 36 ksi", "direction": "longitudinal", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "b_basis"},
+      {"data": {"kind": "elongation_break", "ratio": 0.08}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(b), page 3-232, e (L) row, S-basis; printed 8 percent", "direction": "longitudinal", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 70326524390.3173, "poisson_ratio": 0.33}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(b), page 3-232, E and µ rows; printed 10.2 x 10^3 ksi and 0.33", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 71705475848.951}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(b), page 3-232, Ec row; printed 10.4 x 10^3 ksi", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 26544815578.6982}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(b), page 3-232, G row; printed 3.85 x 10^3 ksi", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 2657.2708521795}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(b), page 3-232, density row; printed 0.096 lb/in.^3", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "typical"},
+      {"data": {"kind": "thermal_conductivity", "w_m_k": [117.689957313255, 117.689957313255, 117.689957313255], "axes": "material123"}, "source_id": "MIL-HDBK-5J", "conditions": {"temperature_k": 298.15, "state": "Table 3.5.2.0(b), page 3-232, K row; printed 68 Btu/[(hr)(ft^2)(F)/ft] at 77 F", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "typical"},
+      {"data": {"kind": "specific_heat", "j_kg_k": 962.964}, "source_id": "MIL-HDBK-5J", "conditions": {"temperature_k": 373.15, "state": "Table 3.5.2.0(b), page 3-232, C row; printed 0.23 Btu/(lb)(F) at 212 F", "product_form": "sheet", "thickness_min_m": 0.0012954, "thickness_max_m": 0.003175}, "basis": "typical"}
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "mil-hdbk-5j-ti-6al-4v-annealed-casting-to-1.000",
+  "look": "appearance-titanium",
+  "card": {
+    "schema_version": 4,
+    "designation": "Ti-6Al-4V, annealed, hIP Casting, up to 1.000 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Titanium alloy Ti-6Al-4V, condition Annealed, hIP Casting, designated area, up to 1.000 in., to AMS 4962.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On Ftu: \"S-basis. The rounded T99 value is 126 ksi.\"\nThe handbook gives no Poisson's ratio, so the card holds E alone.",
+    "designations": ["Ti-6Al-4V", "AMS 4962"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 861844661.646045}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.4.1.0(g), page 5-59, Ftu row, A-basis column; printed 125 ksi", "product_form": "casting", "thickness_max_m": 0.0254, "casting_location": "designated_area"}, "basis": "a_basis"},
+      {"data": {"kind": "tensile_strength", "pa": 882528933.52555}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.4.1.0(g), page 5-59, Ftu row, B-basis column; printed 128 ksi", "product_form": "casting", "thickness_max_m": 0.0254, "casting_location": "designated_area"}, "basis": "b_basis"},
+      {"data": {"kind": "yield_strength", "pa": 820476117.887035}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.4.1.0(g), page 5-59, Fty row, A-basis column; printed 119 ksi", "product_form": "casting", "thickness_max_m": 0.0254, "casting_location": "designated_area"}, "basis": "a_basis"},
+      {"data": {"kind": "yield_strength", "pa": 841160389.76654}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.4.1.0(g), page 5-59, Fty row, B-basis column; printed 122 ksi", "product_form": "casting", "thickness_max_m": 0.0254, "casting_location": "designated_area"}, "basis": "b_basis"},
+      {"data": {"kind": "elongation_break", "ratio": 0.05}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.4.1.0(g), page 5-59, e row, S-basis; printed 5 percent", "product_form": "casting", "thickness_max_m": 0.0254, "casting_location": "designated_area"}, "basis": "minimum"},
+      {"data": {"kind": "tensile_modulus", "pa": 116521398254.545}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.4.1.0(g), page 5-59, E row; printed 16.9 x 10^3 ksi", "product_form": "casting", "thickness_max_m": 0.0254, "casting_location": "designated_area"}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 116521398254.545}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.4.1.0(g), page 5-59, Ec row; printed 16.9 x 10^3 ksi", "product_form": "casting", "thickness_max_m": 0.0254, "casting_location": "designated_area"}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 4428.7847536325}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.4.1.0(b), page 5-53, density row; printed 0.160 lb/in.^3", "product_form": "casting", "thickness_max_m": 0.0254, "casting_location": "designated_area"}, "basis": "typical"}
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "mil-hdbk-5j-17-4ph-h1150m-bar-to-8.000",
+  "look": "appearance-stainless-steel-brushed",
+  "card": {
+    "schema_version": 4,
+    "designation": "17-4PH H1150M, bar, under 8.000 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Precipitation-hardening stainless steel 17-4PH, temper H1150M, bar, under 8.000 in., to AMS 5643.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On the condition and every value: \"Not covered by AMS 5643. S values are producer’s guaranteed minimum tensile properties.\" On every mechanical property: \"Design allowables were based upon data from samples of material, supplied in the solution treated condition, which were aged to demonstrate response to heat treatment by suppliers.\"\nThe handbook prints the density as 0.282 (H900), 0.283 (H1075), 0.284 (H1150); the card holds 0.283.",
+    "designations": ["17-4PH H1150M", "AMS 5643"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 792897088.714362}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.6.9.0(e), page 2-199, Ftu (L) row, S-basis column; printed 115 ksi", "direction": "longitudinal", "product_form": "bar", "thickness_max_m": 0.2032, "diameter_max_m": 0.2032}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 517106796.987627}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.6.9.0(e), page 2-199, Fty (L) row, S-basis column; printed 75 ksi", "direction": "longitudinal", "product_form": "bar", "thickness_max_m": 0.2032, "diameter_max_m": 0.2032}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.18}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.6.9.0(e), page 2-199, e (L) row, S-basis; printed 18 percent", "direction": "longitudinal", "product_form": "bar", "thickness_max_m": 0.2032, "diameter_max_m": 0.2032}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 196500582855.298, "poisson_ratio": 0.27}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.6.9.0(e), page 2-199, E and µ rows; printed 28.5 x 10^3 ksi and 0.27", "product_form": "bar", "thickness_max_m": 0.2032, "diameter_max_m": 0.2032}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 206842718795.051}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.6.9.0(e), page 2-199, Ec row; printed 30.0 x 10^3 ksi", "product_form": "bar", "thickness_max_m": 0.2032, "diameter_max_m": 0.2032}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 77221281683.4856}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.6.9.0(e), page 2-199, G row; printed 11.2 x 10^3 ksi", "product_form": "bar", "thickness_max_m": 0.2032, "diameter_max_m": 0.2032}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 7833.41303298748}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.6.9.0(e), page 2-199, density row; printed 0.283 lb/in.^3", "product_form": "bar", "thickness_max_m": 0.2032, "diameter_max_m": 0.2032}, "basis": "typical"}
+    ]
+  }
+}

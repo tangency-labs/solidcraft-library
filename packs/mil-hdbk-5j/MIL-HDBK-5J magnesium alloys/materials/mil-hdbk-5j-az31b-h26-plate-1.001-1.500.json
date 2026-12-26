@@ -1,0 +1,24 @@
+{
+  "id": "mil-hdbk-5j-az31b-h26-plate-1.001-1.500",
+  "look": "appearance-aluminum-satin",
+  "card": {
+    "schema_version": 3,
+    "designation": "AZ31B-H26, plate, 1.001 to 1.500 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Magnesium alloy AZ31B, temper H26, plate, 1.001 to 1.500 in., to AMS 4376.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On Fcy (LT): \"Fcy(LT) allowables are equal to or greater than Fcy(L) values.\"",
+    "designations": ["AZ31B-H26", "AMS 4376"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 241316505.260893}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(c), page 4-8, Ftu (L) row, S-basis column; printed 35 ksi", "direction": "longitudinal", "product_form": "plate", "thickness_min_m": 0.0254254, "thickness_max_m": 0.0381}, "basis": "minimum"},
+      {"data": {"kind": "tensile_strength", "pa": 248211262.554061}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(c), page 4-8, Ftu (LT) row, S-basis column; printed 36 ksi", "direction": "long_transverse", "product_form": "plate", "thickness_min_m": 0.0254254, "thickness_max_m": 0.0381}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 151684660.449704}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(c), page 4-8, Fty (L) row, S-basis column; printed 22 ksi", "direction": "longitudinal", "product_form": "plate", "thickness_min_m": 0.0254254, "thickness_max_m": 0.0381}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 172368932.329209}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(c), page 4-8, Fty (LT) row, S-basis column; printed 25 ksi", "direction": "long_transverse", "product_form": "plate", "thickness_min_m": 0.0254254, "thickness_max_m": 0.0381}, "basis": "minimum"},
+      {"data": {"kind": "compressive_yield_strength", "pa": 103421359.397525}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(c), page 4-8, Fcy (L) row, S-basis column; printed 15 ksi", "direction": "longitudinal", "product_form": "plate", "thickness_min_m": 0.0254254, "thickness_max_m": 0.0381}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.06}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(c), page 4-8, e (L) row, S-basis; printed 6 percent", "direction": "longitudinal", "product_form": "plate", "thickness_min_m": 0.0254254, "thickness_max_m": 0.0381}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 44815922405.5943, "poisson_ratio": 0.35}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(c), page 4-8, E and µ rows; printed 6.5 x 10^3 ksi and 0.35", "product_form": "plate", "thickness_min_m": 0.0254254, "thickness_max_m": 0.0381}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 44815922405.5943}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(c), page 4-8, Ec row; printed 6.5 x 10^3 ksi", "product_form": "plate", "thickness_min_m": 0.0254254, "thickness_max_m": 0.0381}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 16547417503.6041}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(c), page 4-8, G row; printed 2.4 x 10^3 ksi", "product_form": "plate", "thickness_min_m": 0.0254254, "thickness_max_m": 0.0381}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 1768.74591098198}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(c), page 4-8, density row; printed 0.0639 lb/in.^3", "product_form": "plate", "thickness_min_m": 0.0254254, "thickness_max_m": 0.0381}, "basis": "typical"}
+    ]
+  }
+}

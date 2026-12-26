@@ -1,0 +1,25 @@
+{
+  "id": "mil-hdbk-5j-zk60a-t5-extrusion-under-2.000",
+  "look": "appearance-aluminum-satin",
+  "card": {
+    "schema_version": 4,
+    "designation": "ZK60A-T5, extruded rod, bar, and solid shapes, area under 2.000 sq in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Magnesium alloy ZK60A, temper T5, extruded rod, bar, and solid shapes, area under 2.000 sq in., to AMS 4352.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.",
+    "designations": ["ZK60A-T5", "AMS 4352"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 310264078.192576}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, Ftu (L) row, S-basis column; printed 45 ksi", "direction": "longitudinal", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 248211262.554061}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, Fty (L) row, S-basis column; printed 36 ksi", "direction": "longitudinal", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "minimum"},
+      {"data": {"kind": "compressive_yield_strength", "pa": 206842718.795051}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, Fcy (L) row, S-basis column; printed 30 ksi", "direction": "longitudinal", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "minimum"},
+      {"data": {"kind": "shear_strength", "pa": 151684660.449704}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, Fsu row, S-basis column; printed 22 ksi", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "minimum"},
+      {"data": {"kind": "bearing_ultimate_strength", "pa": 489527767.814954, "edge_distance_ratio": 2.0}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, Fbru row at e/D = 2.0, S-basis column; printed 71 ksi", "method": "Dry pin (MIL-HDBK-5J section 1.4.7.1)", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "minimum"},
+      {"data": {"kind": "bearing_yield_strength", "pa": 324053592.778913, "edge_distance_ratio": 2.0}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, Fbry row at e/D = 2.0, S-basis column; printed 47 ksi", "method": "Dry pin (MIL-HDBK-5J section 1.4.7.1)", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.04}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, e (L) row, S-basis; printed 4 percent", "direction": "longitudinal", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 44815922405.5943, "poisson_ratio": 0.35}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, E and µ rows; printed 6.5 x 10^3 ksi and 0.35", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 44815922405.5943}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, Ec row; printed 6.5 x 10^3 ksi", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 16547417503.6041}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, G row; printed 2.4 x 10^3 ksi", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 1824.10572040239}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.3.0(c), page 4-21, density row; printed 0.0659 lb/in.^3", "product_form": "extrusion", "area_max_m2": 0.00129032}, "basis": "typical"}
+    ]
+  }
+}

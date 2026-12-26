@@ -1,0 +1,22 @@
+{
+  "id": "mil-hdbk-5j-az31b-f-extrusion-0.028-0.250",
+  "look": "appearance-aluminum-satin",
+  "card": {
+    "schema_version": 3,
+    "designation": "AZ31B-F, extruded tube, 0.028 to 0.250 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Magnesium alloy AZ31B, temper F, extruded tube, 0.028 to 0.250 in., to ASTM B 107.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On the thickness: \"Wall thickness for tube; for outside diameter ≤ 6.000 inches.\"",
+    "designations": ["AZ31B-F", "ASTM B 107"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 220632233.381388}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(d), page 4-9, Ftu (L) row, S-basis column; printed 32 ksi", "direction": "longitudinal", "product_form": "extrusion", "thickness_min_m": 0.0007112, "thickness_max_m": 0.00635}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 110316116.690694}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(d), page 4-9, Fty (L) row, S-basis column; printed 16 ksi", "direction": "longitudinal", "product_form": "extrusion", "thickness_min_m": 0.0007112, "thickness_max_m": 0.00635}, "basis": "minimum"},
+      {"data": {"kind": "compressive_yield_strength", "pa": 68947572.9316836}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(d), page 4-9, Fcy (L) row, S-basis column; printed 10 ksi", "direction": "longitudinal", "product_form": "extrusion", "thickness_min_m": 0.0007112, "thickness_max_m": 0.00635}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.08}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(d), page 4-9, e (L) row, S-basis; printed 8 percent", "direction": "longitudinal", "product_form": "extrusion", "thickness_min_m": 0.0007112, "thickness_max_m": 0.00635}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 44815922405.5943, "poisson_ratio": 0.35}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(d), page 4-9, E and µ rows; printed 6.5 x 10^3 ksi and 0.35", "product_form": "extrusion", "thickness_min_m": 0.0007112, "thickness_max_m": 0.00635}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 44815922405.5943}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(d), page 4-9, Ec row; printed 6.5 x 10^3 ksi", "product_form": "extrusion", "thickness_min_m": 0.0007112, "thickness_max_m": 0.00635}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 16547417503.6041}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(d), page 4-9, G row; printed 2.4 x 10^3 ksi", "product_form": "extrusion", "thickness_min_m": 0.0007112, "thickness_max_m": 0.00635}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 1768.74591098198}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 4.2.1.0(d), page 4-9, density row; printed 0.0639 lb/in.^3", "product_form": "extrusion", "thickness_min_m": 0.0007112, "thickness_max_m": 0.00635}, "basis": "typical"}
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "format": "solidcraft-library-folder/1",
+  "id": "mil-hdbk-5j.aluminium-forgings-castings",
+  "name": "MIL-HDBK-5J aluminium forgings and castings",
+  "provenance": {
+    "license": "LicenseRef-US-Government-Work",
+    "author": "US Department of Defense (MIL-HDBK-5J)",
+    "source_url": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"
+  }
+}

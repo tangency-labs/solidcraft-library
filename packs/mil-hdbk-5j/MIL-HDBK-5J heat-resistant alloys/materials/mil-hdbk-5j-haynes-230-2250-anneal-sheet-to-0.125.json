@@ -1,0 +1,21 @@
+{
+  "id": "mil-hdbk-5j-haynes-230-2250-anneal-sheet-to-0.125",
+  "look": "appearance-steel-satin",
+  "card": {
+    "schema_version": 4,
+    "designation": "HAYNES 230, 2250 Anneal, sheet, up to 0.125 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Nickel alloy HAYNES 230, condition 2250 Anneal, sheet, up to 0.125 in., to AMS 5878.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.",
+    "designations": ["HAYNES 230", "AMS 5878"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 786002331.421193}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.9.0(b), page 6-97, Ftu (LT) row, A-basis column; printed 114 ksi", "direction": "long_transverse", "product_form": "sheet", "thickness_max_m": 0.003175, "diameter_max_m": 0.003175}, "basis": "a_basis"},
+      {"data": {"kind": "tensile_strength", "pa": 806686603.300698}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.9.0(b), page 6-97, Ftu (LT) row, B-basis column; printed 117 ksi", "direction": "long_transverse", "product_form": "sheet", "thickness_max_m": 0.003175, "diameter_max_m": 0.003175}, "basis": "b_basis"},
+      {"data": {"kind": "yield_strength", "pa": 337843107.36525}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.9.0(b), page 6-97, Fty (LT) row, A-basis column; printed 49 ksi", "direction": "long_transverse", "product_form": "sheet", "thickness_max_m": 0.003175, "diameter_max_m": 0.003175}, "basis": "a_basis"},
+      {"data": {"kind": "yield_strength", "pa": 365422136.537923}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.9.0(b), page 6-97, Fty (LT) row, B-basis column; printed 53 ksi", "direction": "long_transverse", "product_form": "sheet", "thickness_max_m": 0.003175, "diameter_max_m": 0.003175}, "basis": "b_basis"},
+      {"data": {"kind": "elongation_break", "ratio": 0.39}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.9.0(b), page 6-97, e (LT) row, A-basis column; printed 39 percent", "direction": "long_transverse", "product_form": "sheet", "thickness_max_m": 0.003175, "diameter_max_m": 0.003175}, "basis": "a_basis"},
+      {"data": {"kind": "elongation_break", "ratio": 0.42}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.9.0(b), page 6-97, e (LT) row, B-basis column; printed 42 percent", "direction": "long_transverse", "product_form": "sheet", "thickness_max_m": 0.003175, "diameter_max_m": 0.003175}, "basis": "b_basis"},
+      {"data": {"kind": "density", "kg_m3": 8968.28912610581}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.9.0(b), page 6-97, density row; printed 0.324 lb/in.^3", "product_form": "sheet", "thickness_max_m": 0.003175, "diameter_max_m": 0.003175}, "basis": "typical"}
+    ]
+  }
+}

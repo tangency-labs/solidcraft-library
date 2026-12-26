@@ -1,0 +1,24 @@
+{
+  "id": "mil-hdbk-5j-cp-3-ti-annealed-sheet-to-1.000",
+  "look": "appearance-titanium",
+  "card": {
+    "schema_version": 4,
+    "designation": "CP-3 titanium, annealed, sheet, strip, and plate, up to 1.000 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Commercially pure titanium CP-3, condition Annealed, sheet, strip, and plate, up to 1.000 in., to AMS 4902 or AMS-T-9046.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On e (L) and e (LT): \"Thickness of 0.025 inch and above.\"\nThe handbook gives no Poisson's ratio, so the card holds E alone.",
+    "designations": ["CP-3 titanium", "AMS 4902", "AMS-T-9046"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 344737864.658418}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.2.1.0(b), page 5-7, Ftu (L) row, S-basis column; printed 50 ksi", "direction": "longitudinal", "thickness_max_m": 0.0254, "diameter_max_m": 0.0254}, "basis": "minimum"},
+      {"data": {"kind": "tensile_strength", "pa": 344737864.658418}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.2.1.0(b), page 5-7, Ftu (LT) row, S-basis column; printed 50 ksi", "direction": "long_transverse", "thickness_max_m": 0.0254, "diameter_max_m": 0.0254}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 275790291.726734}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.2.1.0(b), page 5-7, Fty (L) row, S-basis column; printed 40 ksi", "direction": "longitudinal", "thickness_max_m": 0.0254, "diameter_max_m": 0.0254}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 275790291.726734}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.2.1.0(b), page 5-7, Fty (LT) row, S-basis column; printed 40 ksi", "direction": "long_transverse", "thickness_max_m": 0.0254, "diameter_max_m": 0.0254}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.2}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.2.1.0(b), page 5-7, e (L) row, S-basis; printed 20 percent", "direction": "longitudinal", "thickness_max_m": 0.0254, "diameter_max_m": 0.0254}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.2}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.2.1.0(b), page 5-7, e (LT) row, S-basis; printed 20 percent", "direction": "long_transverse", "thickness_max_m": 0.0254, "diameter_max_m": 0.0254}, "basis": "minimum"},
+      {"data": {"kind": "tensile_modulus", "pa": 106868738044.11}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.2.1.0(b), page 5-7, E row; printed 15.5 x 10^3 ksi", "thickness_max_m": 0.0254, "diameter_max_m": 0.0254}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 110316116690.694}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.2.1.0(b), page 5-7, Ec row; printed 16.0 x 10^3 ksi", "thickness_max_m": 0.0254, "diameter_max_m": 0.0254}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 44815922405.5943}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.2.1.0(b), page 5-7, G row; printed 6.5 x 10^3 ksi", "thickness_max_m": 0.0254, "diameter_max_m": 0.0254}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 4511.82446776311}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 5.2.1.0(b), page 5-7, density row; printed 0.163 lb/in.^3", "thickness_max_m": 0.0254, "diameter_max_m": 0.0254}, "basis": "typical"}
+    ]
+  }
+}

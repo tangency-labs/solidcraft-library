@@ -1,0 +1,22 @@
+{
+  "id": "mil-hdbk-5j-maraging-280-maraged-plate-over-0.250",
+  "look": "appearance-steel-satin",
+  "card": {
+    "schema_version": 4,
+    "designation": "280 maraging steel, maraged at 900 °F, plate, over 0.250 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "18 % nickel maraging steel, grade 280 (300), condition Maraged at 900 °F, plate, over 0.250 in., to AMS 6521.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On the specification: \"Noncurrent specification.\" On e (L): \"Elongation properties vary with thickness as follows: ≤0.090 2.5% 0.091-0.125 3.0% 0.126-0.250 4.0% 0.251-0.375 5.0% ≥0.376 6.0%\"",
+    "designations": ["280 maraging steel", "AMS 6521"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 1930532042.08714}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.5.1.0(c), page 2-95, Ftu (T) row, S-basis column; printed 280 ksi", "direction": "transverse", "product_form": "plate", "thickness_min_m": 0.00635, "diameter_min_m": 0.00635}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 1861584469.15546}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.5.1.0(c), page 2-95, Fty (T) row, S-basis column; printed 270 ksi", "direction": "transverse", "product_form": "plate", "thickness_min_m": 0.00635, "diameter_min_m": 0.00635}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.04}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.5.1.0(c), page 2-95, elongation footnote, S-basis; printed 4.0 percent", "product_form": "plate", "thickness_min_m": 0.00635, "thickness_max_m": 0.00635, "diameter_min_m": 0.00635}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.05}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.5.1.0(c), page 2-95, elongation footnote, S-basis; printed 5.0 percent", "product_form": "plate", "thickness_min_m": 0.0063754, "thickness_max_m": 0.009525, "diameter_min_m": 0.00635}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.06}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.5.1.0(c), page 2-95, elongation footnote, S-basis; printed 6.0 percent", "product_form": "plate", "thickness_min_m": 0.0095504, "diameter_min_m": 0.00635}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 182711068268.962, "poisson_ratio": 0.31}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.5.1.0(c), page 2-95, E and µ rows; printed 26.5 x 10^3 ksi and 0.31", "product_form": "plate", "thickness_min_m": 0.00635, "diameter_min_m": 0.00635}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 197190058584.615}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.5.1.0(c), page 2-95, Ec (L) row; printed 28.6 x 10^3 ksi", "direction": "longitudinal", "product_form": "plate", "thickness_min_m": 0.00635, "diameter_min_m": 0.00635}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 7916.45274711809}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.5.1.0(c), page 2-95, density row; printed 0.286 lb/in.^3", "product_form": "plate", "thickness_min_m": 0.00635, "diameter_min_m": 0.00635}, "basis": "typical"}
+    ]
+  }
+}

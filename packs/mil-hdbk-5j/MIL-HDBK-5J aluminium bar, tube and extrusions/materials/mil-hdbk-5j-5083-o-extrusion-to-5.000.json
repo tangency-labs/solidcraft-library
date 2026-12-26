@@ -1,0 +1,22 @@
+{
+  "id": "mil-hdbk-5j-5083-o-extrusion-to-5.000",
+  "look": "appearance-aluminum-satin",
+  "card": {
+    "schema_version": 3,
+    "designation": "5083-O, extrusion, up to 5.000 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Aluminium-magnesium alloy 5083, temper O, extrusion, up to 5.000 in., to AMS-QQ-A-200/4.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On the thickness: \"Cross-sectional area ≤32 in2.\"\nThe printed shear modulus of 3.35 x 10^3 ksi is left off: the table's own E and Poisson's ratio give 3.83, and the 5083 sheet table prints 3.85, so it looks misprinted.",
+    "designations": ["5083-O", "AMS-QQ-A-200/4"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 268895534.433566}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(c), page 3-233, Ftu (L) row, S-basis column; printed 39 ksi", "direction": "longitudinal", "product_form": "extrusion", "thickness_max_m": 0.127}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 110316116.690694}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(c), page 3-233, Fty (L) row, S-basis column; printed 16 ksi", "direction": "longitudinal", "product_form": "extrusion", "thickness_max_m": 0.127}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.14}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(c), page 3-233, e (L) row, S-basis; printed 14 percent", "direction": "longitudinal", "product_form": "extrusion", "thickness_max_m": 0.127}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 70326524390.3173, "poisson_ratio": 0.33}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(c), page 3-233, E and µ rows; printed 10.2 x 10^3 ksi and 0.33", "product_form": "extrusion", "thickness_max_m": 0.127}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 71705475848.951}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(c), page 3-233, Ec row; printed 10.4 x 10^3 ksi", "product_form": "extrusion", "thickness_max_m": 0.127}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 2657.2708521795}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.5.2.0(c), page 3-233, density row; printed 0.096 lb/in.^3", "product_form": "extrusion", "thickness_max_m": 0.127}, "basis": "typical"},
+      {"data": {"kind": "specific_heat", "j_kg_k": 962.964}, "source_id": "MIL-HDBK-5J", "conditions": {"temperature_k": 373.15, "state": "Table 3.5.2.0(c), page 3-233, C row; printed 0.23 Btu/(lb)(F) at 212 F", "product_form": "extrusion", "thickness_max_m": 0.127}, "basis": "typical"},
+      {"data": {"kind": "thermal_conductivity", "w_m_k": [117.689957313255, 117.689957313255, 117.689957313255], "axes": "material123"}, "source_id": "MIL-HDBK-5J", "conditions": {"temperature_k": 298.15, "state": "Table 3.5.2.0(c), page 3-233, K row; printed 68 Btu/[(hr)(ft^2)(F)/ft] at 77 F", "product_form": "extrusion", "thickness_max_m": 0.127}, "basis": "typical"}
+    ]
+  }
+}

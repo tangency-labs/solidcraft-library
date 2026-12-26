@@ -1,0 +1,29 @@
+{
+  "id": "mil-hdbk-5j-355-t6-casting",
+  "look": "appearance-aluminum-satin",
+  "card": {
+    "schema_version": 3,
+    "designation": "355.0-T6, permanent mold casting (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Aluminium-silicon casting alloy 355.0, temper T6, permanent mold casting, as specified, to AMS 4281.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On Ftu, Fty and e: \"Conformance to tensile property requirements is determined by testing specimens cut from casting only when specified on drawing.\"",
+    "designations": ["355.0-T6", "AMS 4281"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 186158446.915546}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, Ftu row, S-basis column; printed 27 ksi", "product_form": "casting"}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 117210873.983862}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, Fty row, S-basis column; printed 17 ksi", "product_form": "casting"}, "basis": "minimum"},
+      {"data": {"kind": "compressive_yield_strength", "pa": 117210873.983862}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, Fcy row, S-basis column; printed 17 ksi", "product_form": "casting"}, "basis": "minimum"},
+      {"data": {"kind": "shear_strength", "pa": 117210873.983862}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, Fsu row, S-basis column; printed 17 ksi", "product_form": "casting"}, "basis": "minimum"},
+      {"data": {"kind": "bearing_ultimate_strength", "pa": 317158835.485745, "edge_distance_ratio": 1.5}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, Fbru row at e/D = 1.5, S-basis column; printed 46 ksi", "method": "Dry pin (MIL-HDBK-5J section 1.4.7.1)", "product_form": "casting"}, "basis": "minimum"},
+      {"data": {"kind": "bearing_ultimate_strength", "pa": 399895923.003765, "edge_distance_ratio": 2.0}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, Fbru row at e/D = 2.0, S-basis column; printed 58 ksi", "method": "Dry pin (MIL-HDBK-5J section 1.4.7.1)", "product_form": "casting"}, "basis": "minimum"},
+      {"data": {"kind": "bearing_yield_strength", "pa": 186158446.915546, "edge_distance_ratio": 1.5}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, Fbry row at e/D = 1.5, S-basis column; printed 27 ksi", "method": "Dry pin (MIL-HDBK-5J section 1.4.7.1)", "product_form": "casting"}, "basis": "minimum"},
+      {"data": {"kind": "bearing_yield_strength", "pa": 220632233.381388, "edge_distance_ratio": 2.0}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, Fbry row at e/D = 2.0, S-basis column; printed 32 ksi", "method": "Dry pin (MIL-HDBK-5J section 1.4.7.1)", "product_form": "casting"}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.004}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, e row, S-basis; printed 0.4 percent", "product_form": "casting"}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 71016000119.6341, "poisson_ratio": 0.33}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, E and µ rows; printed 10.3 x 10^3 ksi and 0.33", "product_form": "casting"}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 71016000119.6341}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, Ec row; printed 10.3 x 10^3 ksi", "product_form": "casting"}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 26200077714.0398}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, G row; printed 3.8 x 10^3 ksi", "product_form": "casting"}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 2712.63066159991}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.9.2.0(b), page 3-499, density row; printed 0.098 lb/in.^3", "product_form": "casting"}, "basis": "typical"},
+      {"data": {"kind": "specific_heat", "j_kg_k": 962.964}, "source_id": "MIL-HDBK-5J", "conditions": {"temperature_k": 373.15, "state": "Table 3.9.2.0(b), page 3-499, C row; printed 0.23 Btu/(lb)(F) at 212 F", "product_form": "casting"}, "basis": "typical"},
+      {"data": {"kind": "thermal_conductivity", "w_m_k": [152.304650640682, 152.304650640682, 152.304650640682], "axes": "material123"}, "source_id": "MIL-HDBK-5J", "conditions": {"temperature_k": 298.15, "state": "Table 3.9.2.0(b), page 3-499, K row; printed 88 Btu/[(hr)(ft^2)(F)/ft] at 77 F", "product_form": "casting"}, "basis": "typical"}
+    ]
+  }
+}

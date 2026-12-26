@@ -1,0 +1,22 @@
+{
+  "id": "mil-hdbk-5j-c86500-cast-casting",
+  "look": "appearance-brass-polished",
+  "card": {
+    "schema_version": 4,
+    "designation": "C86500, as cast, sand and centrifugal casting (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Manganese bronze C86500, condition As cast, sand and centrifugal casting, any area, to AMS 4860.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On Ftu, Fty and e: \"When specified, conformance to tensile property requirements is determined by testing specimens cut from casting.\"\nThe handbook gives no Poisson's ratio, so the card holds E alone. Left off, because a card has no place for it: electrical conductivity, printed 22.0 % IACS.",
+    "designations": ["C86500", "AMS 4860"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 448159224.055943}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.1.0(c), page 7-10, Ftu row, S-basis column; printed 65 ksi", "product_form": "casting", "casting_location": "any_area"}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 172368932.329209}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.1.0(c), page 7-10, Fty row, S-basis column; printed 25 ksi", "product_form": "casting", "casting_location": "any_area"}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.2}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.1.0(c), page 7-10, e row, S-basis; printed 20 percent", "product_form": "casting", "casting_location": "any_area"}, "basis": "minimum"},
+      {"data": {"kind": "tensile_modulus", "pa": 103421359397.525}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.1.0(c), page 7-10, E row; printed 15.0 x 10^3 ksi", "product_form": "casting", "casting_location": "any_area"}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 8331.65131777114}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.1.0(c), page 7-10, density row; printed 0.301 lb/in.^3", "product_form": "casting", "casting_location": "any_area"}, "basis": "typical"},
+      {"data": {"kind": "specific_heat", "j_kg_k": 376.812}, "source_id": "MIL-HDBK-5J", "conditions": {"temperature_k": 293.15, "state": "Table 7.3.1.0(c), page 7-10, C row; printed 0.09 Btu/(lb)(F) at 68 F", "product_form": "casting", "casting_location": "any_area"}, "basis": "typical"},
+      {"data": {"kind": "thermal_conductivity", "w_m_k": [86.5367333185695, 86.5367333185695, 86.5367333185695], "axes": "material123"}, "source_id": "MIL-HDBK-5J", "conditions": {"temperature_k": 293.15, "state": "Table 7.3.1.0(c), page 7-10, K row; printed 50 Btu/[(hr)(ft^2)(F)/ft] at 68 F", "product_form": "casting", "casting_location": "any_area"}, "basis": "typical"},
+      {"data": {"kind": "thermal_expansion", "per_k": [2.034e-05, 2.034e-05, 2.034e-05], "axes": "material123"}, "source_id": "MIL-HDBK-5J", "conditions": {"temperature_k": 293.15, "temperature_max_k": 373.15, "state": "Table 7.3.1.0(c), page 7-10, α row; printed 11.3 x 10^-6 in./in./F for 68 to 212 F", "product_form": "casting", "casting_location": "any_area"}, "basis": "typical"}
+    ]
+  }
+}

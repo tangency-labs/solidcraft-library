@@ -1,0 +1,21 @@
+{
+  "id": "mil-hdbk-5j-6061-t62-bar-to-8.000",
+  "look": "appearance-aluminum-satin",
+  "card": {
+    "schema_version": 4,
+    "designation": "6061-T62, rolled, drawn, or cold-finished rod and special shapes, up to 8.000 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Aluminium-magnesium-silicon alloy 6061, temper T62, rolled, drawn, or cold-finished rod and special shapes, up to 8.000 in.; area up to 50 sq in., to AMS 4115, AMS 4116 or AMS-QQ-A-225/8.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On the condition: \"Design allowables were based upon data obtained from testing samples of material, supplied in the O or F temper, which were heat treated to demonstrate response to heat treatment by suppliers.\"",
+    "designations": ["6061-T62", "AMS 4115", "AMS 4116", "AMS-QQ-A-225/8"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 289579806.313071}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.6.2.0(d), page 3-269, Ftu (L) row, S-basis column; printed 42 ksi", "direction": "longitudinal", "product_form": "bar", "thickness_max_m": 0.2032, "area_max_m2": 0.032258}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 241316505.260893}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.6.2.0(d), page 3-269, Fty (L) row, S-basis column; printed 35 ksi", "direction": "longitudinal", "product_form": "bar", "thickness_max_m": 0.2032, "area_max_m2": 0.032258}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.1}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.6.2.0(d), page 3-269, e (L) row, S-basis; printed 10 percent", "direction": "longitudinal", "product_form": "bar", "thickness_max_m": 0.2032, "area_max_m2": 0.032258}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 68258097202.3668, "poisson_ratio": 0.33}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.6.2.0(d), page 3-269, E and µ rows; printed 9.9 x 10^3 ksi and 0.33", "product_form": "bar", "thickness_max_m": 0.2032, "area_max_m2": 0.032258}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 69637048661.0004}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.6.2.0(d), page 3-269, Ec row; printed 10.1 x 10^3 ksi", "product_form": "bar", "thickness_max_m": 0.2032, "area_max_m2": 0.032258}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 26200077714.0398}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.6.2.0(d), page 3-269, G row; printed 3.8 x 10^3 ksi", "product_form": "bar", "thickness_max_m": 0.2032, "area_max_m2": 0.032258}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 2712.63066159991}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.6.2.0(d), page 3-269, density row; printed 0.098 lb/in.^3", "product_form": "bar", "thickness_max_m": 0.2032, "area_max_m2": 0.032258}, "basis": "typical"}
+    ]
+  }
+}

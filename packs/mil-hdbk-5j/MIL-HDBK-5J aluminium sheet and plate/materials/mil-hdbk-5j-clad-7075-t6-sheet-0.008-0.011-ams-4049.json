@@ -1,0 +1,22 @@
+{
+  "id": "mil-hdbk-5j-clad-7075-t6-sheet-0.008-0.011-ams-4049",
+  "look": "appearance-aluminum-satin",
+  "card": {
+    "schema_version": 4,
+    "designation": "7075-T6 clad sheet, 0.008 to 0.011 in., AMS 4049 (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Aluminium-zinc alloy 7075 in temper T6, clad sheet 0.008 to 0.011 in. thick, to AMS 4049.\nThe strengths are the handbook's room-temperature design values, each in the grain direction it names. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nE and Ec are the primary moduli, of the core and cladding together before the cladding yields. The secondary moduli hold past that.",
+    "designations": ["7075-T6", "AMS 4049"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 468843495.935449}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.7.6.0(c1), page 3-375, Ftu (LT) row, S-basis column; printed 68 ksi", "direction": "long_transverse", "product_form": "sheet", "thickness_min_m": 0.0002032, "thickness_max_m": 0.0002794}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 399895923.003765}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.7.6.0(c1), page 3-375, Fty (LT) row, S-basis column; printed 58 ksi", "direction": "long_transverse", "product_form": "sheet", "thickness_min_m": 0.0002032, "thickness_max_m": 0.0002794}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.05}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.7.6.0(c1), page 3-375, e (LT) row, S-basis; printed 5 percent", "direction": "long_transverse", "product_form": "sheet", "thickness_min_m": 0.0002032, "thickness_max_m": 0.0002794}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 71016000119.6341, "poisson_ratio": 0.33}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.7.6.0(c1), page 3-375, E primary and µ rows; printed 10.3 x 10^3 ksi and 0.33", "product_form": "sheet", "thickness_min_m": 0.0002032, "thickness_max_m": 0.0002794}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 72394951578.2678}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.7.6.0(c1), page 3-375, Ec primary row; printed 10.5 x 10^3 ksi", "product_form": "sheet", "thickness_min_m": 0.0002032, "thickness_max_m": 0.0002794}, "basis": "typical"},
+      {"data": {"kind": "secondary_modulus", "pa": 65500194285.0994}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.7.6.0(c1), page 3-375, E secondary row; printed 9.5 x 10^3 ksi", "product_form": "sheet", "thickness_min_m": 0.0002032, "thickness_max_m": 0.0002794}, "basis": "typical"},
+      {"data": {"kind": "secondary_compression_modulus", "pa": 66879145743.7331}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.7.6.0(c1), page 3-375, Ec secondary row; printed 9.7 x 10^3 ksi", "product_form": "sheet", "thickness_min_m": 0.0002032, "thickness_max_m": 0.0002794}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 2795.67037573052}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 3.7.6.0(c1), page 3-375, density row; printed 0.101 lb/in.^3", "product_form": "sheet", "thickness_min_m": 0.0002032, "thickness_max_m": 0.0002794}, "basis": "typical"}
+    ]
+  }
+}

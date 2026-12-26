@@ -1,0 +1,21 @@
+{
+  "id": "mil-hdbk-5j-9ni-4co-0.30c-qt-sheet-to-0.249",
+  "look": "appearance-steel-satin",
+  "card": {
+    "schema_version": 3,
+    "designation": "9Ni-4Co-0.30C, quenched and tempered, sheet, strip, and plate, up to 0.249 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "High-strength steel 9Ni-4Co-0.30C, condition Quenched and tempered, sheet, strip, and plate, up to 0.249 in., to AMS 6524.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On the specification: \"Noncurrent specification.\" On every value: \"Design values are applicable only to parts for which the indicated Ftu has been substantiated by adequate quality control testing.\"\nThe handbook gives no Poisson's ratio, so the card holds E alone.",
+    "designations": ["9Ni-4Co-0.30C", "AMS 6524"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 1516846604.49704}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.4.3.0(b), page 2-80, Ftu (LT) row, S-basis column; printed 220 ksi", "direction": "long_transverse", "thickness_max_m": 0.0063246}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 1275530099.23615}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.4.3.0(b), page 2-80, Fty (LT) row, S-basis column; printed 185 ksi", "direction": "long_transverse", "thickness_max_m": 0.0063246}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.06}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.4.3.0(b), page 2-80, e (LT) row, S-basis; printed 6 percent", "direction": "long_transverse", "thickness_max_m": 0.0063246}, "basis": "minimum"},
+      {"data": {"kind": "tensile_modulus", "pa": 196500582855.298}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.4.3.0(b), page 2-80, E row; printed 28.5 x 10^3 ksi", "thickness_max_m": 0.0063246}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 205463767336.417}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.4.3.0(b), page 2-80, Ec row; printed 29.8 x 10^3 ksi", "thickness_max_m": 0.0063246}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 7750.37331885688}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.4.3.0(b), page 2-80, density row; printed 0.28 lb/in.^3", "thickness_max_m": 0.0063246}, "basis": "typical"},
+      {"data": {"kind": "thermal_conductivity", "w_m_k": [23.0187710627395, 23.0187710627395, 23.0187710627395], "axes": "material123"}, "source_id": "MIL-HDBK-5J", "conditions": {"temperature_k": 297.038888888889, "state": "Table 2.4.3.0(b), page 2-80, K row; printed 13.3 Btu/[(hr)(ft^2)(F)/ft] at 75 F", "thickness_max_m": 0.0063246}, "basis": "typical"}
+    ]
+  }
+}

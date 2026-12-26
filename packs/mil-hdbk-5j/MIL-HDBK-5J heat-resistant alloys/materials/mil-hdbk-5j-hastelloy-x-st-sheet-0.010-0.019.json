@@ -1,0 +1,21 @@
+{
+  "id": "mil-hdbk-5j-hastelloy-x-st-sheet-0.010-0.019",
+  "look": "appearance-steel-satin",
+  "card": {
+    "schema_version": 3,
+    "designation": "Hastelloy X, solution treated (annealed), sheet and plate, 0.010 to 0.019 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Nickel alloy Hastelloy X, condition Solution treated (annealed), sheet and plate, 0.010 to 0.019 in., to AMS 5536.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On the form: \"Test direction longitudinal for widths less than 9 inches: transverse for widths 9 inches and over.\"",
+    "designations": ["Hastelloy X", "AMS 5536"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 723949515.782678}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.1.0(b), page 6-22, Ftu (LT) row, S-basis column; printed 105 ksi", "direction": "long_transverse", "product_form": "sheet", "thickness_min_m": 0.000254, "thickness_max_m": 0.0004826}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 310264078.192576}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.1.0(b), page 6-22, Fty (LT) row, S-basis column; printed 45 ksi", "direction": "long_transverse", "product_form": "sheet", "thickness_min_m": 0.000254, "thickness_max_m": 0.0004826}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.29}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.1.0(b), page 6-22, e (LT) row, S-basis; printed 29 percent", "direction": "long_transverse", "product_form": "sheet", "thickness_min_m": 0.000254, "thickness_max_m": 0.0004826}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 205463767336.417, "poisson_ratio": 0.32}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.1.0(b), page 6-22, E and µ rows; printed 29.8 x 10^3 ksi and 0.32", "product_form": "sheet", "thickness_min_m": 0.000254, "thickness_max_m": 0.0004826}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 205463767336.417}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.1.0(b), page 6-22, Ec row; printed 29.8 x 10^3 ksi", "product_form": "sheet", "thickness_min_m": 0.000254, "thickness_max_m": 0.0004826}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 77910757412.8025}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.1.0(b), page 6-22, G row; printed 11.3 x 10^3 ksi", "product_form": "sheet", "thickness_min_m": 0.000254, "thickness_max_m": 0.0004826}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 8220.93169893033}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.1.0(b), page 6-22, density row; printed 0.297 lb/in.^3", "product_form": "sheet", "thickness_min_m": 0.000254, "thickness_max_m": 0.0004826}, "basis": "typical"}
+    ]
+  }
+}

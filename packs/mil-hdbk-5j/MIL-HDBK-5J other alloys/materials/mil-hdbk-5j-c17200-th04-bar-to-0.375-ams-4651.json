@@ -1,0 +1,21 @@
+{
+  "id": "mil-hdbk-5j-c17200-th04-bar-to-0.375-ams-4651",
+  "look": "appearance-copper",
+  "card": {
+    "schema_version": 3,
+    "designation": "C17200 TH04, rod and bar, up to 0.375 in., AMS 4651 (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Copper beryllium C17200, temper TH04, rod and bar, up to 0.375 in., to AMS 4651.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.",
+    "designations": ["C17200 TH04", "AMS 4651"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 1275530099.23615}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.2.0(e), page 7-16, Ftu (L) row, S-basis column; printed 185 ksi", "direction": "longitudinal", "product_form": "bar", "thickness_max_m": 0.009525}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 999739807.509412}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.2.0(e), page 7-16, Fty (L) row, S-basis column; printed 145 ksi", "direction": "longitudinal", "product_form": "bar", "thickness_max_m": 0.009525}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.01}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.2.0(e), page 7-16, e (L) row, S-basis; printed 1 percent", "direction": "longitudinal", "product_form": "bar", "thickness_max_m": 0.009525}, "basis": "minimum"},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 127553009923.615, "poisson_ratio": 0.27}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.2.0(e), page 7-16, E and µ rows; printed 18.5 x 10^3 ksi and 0.27", "product_form": "bar", "thickness_max_m": 0.009525}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 128931961382.248}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.2.0(e), page 7-16, Ec row; printed 18.7 x 10^3 ksi", "product_form": "bar", "thickness_max_m": 0.009525}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 50331728240.129}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.2.0(e), page 7-16, G row; printed 7.3 x 10^3 ksi", "product_form": "bar", "thickness_max_m": 0.009525}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 8248.61160364053}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 7.3.2.0(e), page 7-16, density row; printed 0.298 lb/in.^3", "product_form": "bar", "thickness_max_m": 0.009525}, "basis": "typical"}
+    ]
+  }
+}

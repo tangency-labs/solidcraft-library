@@ -1,0 +1,24 @@
+{
+  "id": "mil-hdbk-5j-aisi-4135-nt-sheet-over-0.188",
+  "look": "appearance-steel-satin",
+  "card": {
+    "schema_version": 4,
+    "designation": "AISI 4135, normalized and tempered, stress relieved, sheet, strip, plate, and tubing, over 0.188 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Low-alloy steel AISI 4135, condition Normalized and tempered, stress relieved, sheet, strip, plate, and tubing, over 0.188 in., to AMS 6352 or AMS 6372.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook's footnotes. On the condition: \"Design values are applicable only to parts for which the indicated Ftu has been substantiated by adequate quality control testing.\" On every mechanical property: \"There is no statistical basis (T99 or T90) or specification basis (S) to support the mechanical property values in this table. See Heat Treatment in Section 2.3.0.2.\"\nThe handbook gives its elongation in Table 2.3.1.0(d), by form and thickness.",
+    "designations": ["AISI 4135", "AMS 6352", "AMS 6372"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 620528156.385152}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.3.1.0(g1), page 2-24, Ftu row, no basis; printed 90 ksi", "thickness_min_m": 0.0047752, "diameter_min_m": 0.0047752}},
+      {"data": {"kind": "yield_strength", "pa": 482633010.521785}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.3.1.0(g1), page 2-24, Fty row, no basis; printed 70 ksi", "thickness_min_m": 0.0047752, "diameter_min_m": 0.0047752}},
+      {"data": {"kind": "compressive_yield_strength", "pa": 482633010.521785}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.3.1.0(g1), page 2-24, Fcy row, no basis; printed 70 ksi", "thickness_min_m": 0.0047752, "diameter_min_m": 0.0047752}},
+      {"data": {"kind": "shear_strength", "pa": 372316893.831092}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.3.1.0(g1), page 2-24, Fsu row, no basis; printed 54 ksi", "thickness_min_m": 0.0047752, "diameter_min_m": 0.0047752}},
+      {"data": {"kind": "bearing_ultimate_strength", "pa": 1310003885.70199, "edge_distance_ratio": 2.0}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.3.1.0(g1), page 2-24, Fbru row at e/D = 2.0, no basis; printed 190 ksi", "thickness_min_m": 0.0047752, "diameter_min_m": 0.0047752}},
+      {"data": {"kind": "bearing_yield_strength", "pa": 827370875.180203, "edge_distance_ratio": 2.0}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.3.1.0(g1), page 2-24, Fbry row at e/D = 2.0, no basis; printed 120 ksi", "thickness_min_m": 0.0047752, "diameter_min_m": 0.0047752}},
+      {"data": {"kind": "elasticity", "model": {"symmetry": "isotropic", "young_modulus_pa": 199947961501.882, "poisson_ratio": 0.32}}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.3.1.0(g1), page 2-24, E and µ rows; printed 29.0 x 10^3 ksi and 0.32", "thickness_min_m": 0.0047752, "diameter_min_m": 0.0047752}, "basis": "typical"},
+      {"data": {"kind": "compression_modulus", "pa": 199947961501.882}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.3.1.0(g1), page 2-24, Ec row; printed 29.0 x 10^3 ksi", "thickness_min_m": 0.0047752, "diameter_min_m": 0.0047752}, "basis": "typical"},
+      {"data": {"kind": "shear_modulus", "pa": 75842330224.852}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.3.1.0(g1), page 2-24, G row; printed 11.0 x 10^3 ksi", "thickness_min_m": 0.0047752, "diameter_min_m": 0.0047752}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 7833.41303298748}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 2.3.1.0(g1), page 2-24, density row; printed 0.283 lb/in.^3", "thickness_min_m": 0.0047752, "diameter_min_m": 0.0047752}, "basis": "typical"}
+    ]
+  }
+}

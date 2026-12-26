@@ -1,0 +1,20 @@
+{
+  "id": "mil-hdbk-5j-waspaloy-sta-forging-to-3.500",
+  "look": "appearance-steel-satin",
+  "card": {
+    "schema_version": 4,
+    "designation": "Waspaloy, solution, stabilization, and precipitation heat treated, forging, up to 3.500 in. (MIL-HDBK-5J)",
+    "family": "metal",
+    "description": "Nickel alloy Waspaloy, condition Solution, stabilization, and precipitation heat treated, forging, up to 3.500 in., to AMS 5704.\nThe strengths are the handbook's room-temperature design values. A-basis is the lower of the specification minimum and the value at least 99 % of material exceeds, B-basis is the value 90 % exceeds, both with 95 % confidence, and S-basis is the specification minimum. The elastic constants and physical properties are typical values. Each value is converted exactly from the printed number in its state.\nMIL-HDBK-5J was the last edition of this handbook. The FAA's MMPDS handbook replaced it in 2004, and some design values have changed since, so check a design against the current specification.\nThe handbook gives no Poisson's ratio, so the card holds E alone.",
+    "designations": ["Waspaloy", "AMS 5704"],
+    "sources": [{"id": "MIL-HDBK-5J", "title": "US Department of Defense, \"MIL-HDBK-5J, Metallic Materials and Elements for Aerospace Vehicle Structures\", 31 January 2003", "kind": "public_reference", "license": "US federal government work, not under US copyright (17 U.S.C. 105); facts cited.", "reference": "https://everyspec.com/MIL-HDBK/MIL-HDBK-0001-0099/MIL_HDBK_5J_139/"}],
+    "properties": [
+      {"data": {"kind": "tensile_strength", "pa": 1206582526.30446}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.8.0(b), page 6-91, Ftu (L) row, S-basis column; printed 175 ksi", "direction": "longitudinal", "product_form": "forging", "thickness_max_m": 0.0889}, "basis": "minimum"},
+      {"data": {"kind": "yield_strength", "pa": 827370875.180203}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.8.0(b), page 6-91, Fty (L) row, S-basis column; printed 120 ksi", "direction": "longitudinal", "product_form": "forging", "thickness_max_m": 0.0889}, "basis": "minimum"},
+      {"data": {"kind": "elongation_break", "ratio": 0.15}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.8.0(b), page 6-91, e (L) row, S-basis; printed 15 percent", "direction": "longitudinal", "product_form": "forging", "thickness_max_m": 0.0889}, "basis": "minimum"},
+      {"data": {"kind": "reduction_of_area", "ratio": 0.18}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.8.0(b), page 6-91, RA (L) row, S-basis; printed 18 percent", "direction": "longitudinal", "product_form": "forging", "thickness_max_m": 0.0889}, "basis": "minimum"},
+      {"data": {"kind": "tensile_modulus", "pa": 210979573170.952}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.8.0(b), page 6-91, E row; printed 30.6 x 10^3 ksi", "product_form": "forging", "thickness_max_m": 0.0889}, "basis": "typical"},
+      {"data": {"kind": "density", "kg_m3": 8248.61160364053}, "source_id": "MIL-HDBK-5J", "conditions": {"state": "Table 6.3.8.0(b), page 6-91, density row; printed 0.298 lb/in.^3", "product_form": "forging", "thickness_max_m": 0.0889}, "basis": "typical"}
+    ]
+  }
+}
